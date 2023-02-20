@@ -9,7 +9,7 @@
 
 # Technical Profile
 *  Hardware
-GPU:
-Memory:
-* Original Resolution
-* FPS 
+<br> GPU:
+<br> Memory:
+* Original Resolution:
+* FPS: 
