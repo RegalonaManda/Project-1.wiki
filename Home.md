@@ -1,4 +1,4 @@
-# Home
+
 Welcome to Project-1 MidnightCoffee Studios wiki! This wiki will contain information of the game Altered Beast (1988), and also material for recreating this famous arcade game
 # Altered Beast (1988)
 
