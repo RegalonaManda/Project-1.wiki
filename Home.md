@@ -31,16 +31,16 @@ Nil Barbará / [Nil-BT](https://github.com/Nil-BT)
 Kai Caire / [KaiCaire](https://github.com/KaiCaire)
 
 # Index
-[**0. Home**](https://github.com/RegalonaManda/Project-1/wiki/Welcome-Page#home)
+[**0. Home**](https://github.com/RegalonaManda/Project-1/wiki#home)
 
 ***
 
->[*Altered Beast (1988)*](https://github.com/RegalonaManda/Project-1/wiki/Welcome-Page#altered-beast-1988)
+>[*Altered Beast (1988)*](https://github.com/RegalonaManda/Project-1/wiki#altered-beast-1988)
 
->[*MidnightCoffee Studio*](https://github.com/RegalonaManda/Project-1/wiki/Welcome-Page#midnightcoffee-studios)
+>[*MidnightCoffee Studio*](https://github.com/RegalonaManda/Project-1/wiki#midnightcoffee-studios)
 
->[*Team Photo*](https://github.com/RegalonaManda/Project-1/wiki/Welcome-Page#team-photo)
+>[*Team Photo*](https://github.com/RegalonaManda/Project-1/wiki/#team-photo)
 
->[*Index*](https://github.com/RegalonaManda/Project-1/wiki/Welcome-Page#index)
+>[*Index*](https://github.com/RegalonaManda/Project-1/wiki#index)
 
 
