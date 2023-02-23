@@ -108,3 +108,4 @@ Kai Caire / [KaiCaire](https://github.com/KaiCaire)
 >[*Level Art*](https://github.com/RegalonaManda/Project-1/wiki/5.-Art#level-art)
 
 ***
+[_Next Page_](https://github.com/RegalonaManda/Project-1/wiki/1.-General-Analysis) [>](https://github.com/RegalonaManda/Project-1/wiki/1.-General-Analysis)
