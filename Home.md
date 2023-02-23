@@ -31,6 +31,9 @@ Nil Barbará / [Nil-BT](https://github.com/Nil-BT)
 Kai Caire / [KaiCaire](https://github.com/KaiCaire)
 
 # Index
+
+***
+
 [**0. Home**](https://github.com/RegalonaManda/Project-1/wiki#home)
 
 ***
