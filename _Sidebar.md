@@ -11,6 +11,8 @@
 
 >[*Index*](https://github.com/RegalonaManda/Project-1/wiki#index)
 
+***
+
 [**1. General Analysis**](https://github.com/RegalonaManda/Project-1/wiki/1.-General-Analysis)
 
 ***
@@ -24,6 +26,8 @@
 >[*Tecnical Profile*](https://github.com/RegalonaManda/Project-1/wiki/1.-General-Analysis#genre)
 
 >[*History of the Game*](https://github.com/RegalonaManda/Project-1/wiki/1.-General-Analysis#history-of-the-game)
+
+***
 
 [**2. Design**](https://github.com/RegalonaManda/Project-1/wiki/2.-Design)
 
@@ -47,6 +51,8 @@
 
 >[*Controls*](https://github.com/RegalonaManda/Project-1/wiki/2.-Design#controls)
 
+***
+
 [**3. UI**](https://github.com/RegalonaManda/Project-1/wiki/3.-UI)
 
 ***
@@ -57,6 +63,8 @@
 
 >[*Spritesheet of all the UI Elements*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#spritesheet-of-all-the-ui-elements)
 
+***
+
 [**4. Audio**](https://github.com/RegalonaManda/Project-1/wiki/4.-Audio)
 
 ***
@@ -64,6 +72,8 @@
 >[*Music*](https://github.com/RegalonaManda/Project-1/wiki/4.-Audio#music)
 
 >[*FX*](https://github.com/RegalonaManda/Project-1/wiki/4.-Audio#fx)
+
+***
 
 [**5. Art**](https://github.com/RegalonaManda/Project-1/wiki/5.-Art)
 
