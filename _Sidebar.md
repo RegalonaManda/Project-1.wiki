@@ -62,6 +62,12 @@
 
 >[*Workflow of Menus*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#workflow-of-menus)
 
+>>[*Intro*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#intro)
+>>[*Ingame*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#ingame)
+>>[*Level Transitions*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#level-transitions)
+>>[*Transformations*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#transformations)
+>>[*Credtis*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#credits)
+
 >[*HUD Analysis*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#hud-analysis)
 
 >[*Spritesheet of all the UI Elements*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#spritesheet-of-all-the-ui-elements)
