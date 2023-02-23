@@ -70,7 +70,7 @@
 
 >>[*Transformations*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#transformations)
 
->>[*Credtis*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#credits)
+>>[*Credits*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#credits)
 
 >[*HUD Analysis*](https://github.com/RegalonaManda/Project-1/wiki/3.-UI#hud-analysis)
 
