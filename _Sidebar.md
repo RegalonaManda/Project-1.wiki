@@ -1,4 +1,7 @@
 ## Index
+
+***
+
 [**0. Home**](https://github.com/RegalonaManda/Project-1/wiki#home)
 
 ***
