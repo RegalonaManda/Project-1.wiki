@@ -50,6 +50,8 @@
 
 >>[*Stage 5*](https://github.com/RegalonaManda/Project-1/wiki/2.-Design#stage-5)
 
+>>[*Stage 6*](https://github.com/RegalonaManda/Project-1/wiki/2.-Design#stage-6)
+
 >[*Gameplay*](https://github.com/RegalonaManda/Project-1/wiki/2.-Design#gameplay)
 
 >[*Controls*](https://github.com/RegalonaManda/Project-1/wiki/2.-Design#controls)
