@@ -6,9 +6,9 @@ Welcome to Project-1 MidnightCoffee Studios wiki! This wiki will contain informa
 
 [[https://github.com/RegalonaManda/Project-1/blob/main/ExamplePhotos/0.%20Home/StartScene.jpg | width = 300px]] 
 # MidnightCoffee Studios
-[[https://github.com/RegalonaManda/Project-1/blob/main/ExamplePhotos/0.%20Home/TeamPhoto.JPG | width = 300px]] 
+(Logo Coming Soon)
 # Team Photo
-(Pending Uploading Team Photo)
+[[https://github.com/RegalonaManda/Project-1/blob/main/ExamplePhotos/0.%20Home/TeamPhoto.JPG | width = 300px]] 
 
 
 ### QA
